@@ -17,9 +17,9 @@
 <!-- VERSION_INFO_START -->
 | Component | Version |
 |-----------|---------|
-| **Anthropic Claude Code CLI** | [`2.1.348`](https://github.com/anthropics/claude-code/releases/tag/v2.1.351) |
+| **Anthropic Claude Code CLI** | [`2.1.352`](https://github.com/anthropics/claude-code/releases/tag/v2.1.352) |
 
-> 🔄 Last updated: 2026-12-16T23:23:47Z · [Build #219](https://github.com/stefanbosak/claude-cli/actions/runs/49930657014)
+> 🔄 Last updated: 2026-12-17T19:25:10Z · [Build #220](https://github.com/stefanbosak/claude-cli/actions/runs/50137178345)
 <!-- VERSION_INFO_END -->
 
 ---
