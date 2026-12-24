@@ -16,7 +16,7 @@ on:
         description: 'CLAUDE_CLI_VERSION'
         required: false
         type: string
-        default: '2.1.357'
+        default: '2.1.358'
       CONTAINER_TAG:
         description: 'CONTAINER_TAG (text)'
         required: false
